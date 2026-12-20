@@ -14,6 +14,6 @@ That’s the idea behind *The Unwritten Path*. I’m building the game in Godot,
 
 ## Development and releases
 
-I’m currently refining how conversations work as you switch between typing, clicking replies, and moving around the world.
+Aldren introduces himself the first time you greet him. Elara is happy to talk shop, but her name stays a mystery until you ask “What’s your name?” Once you’ve learned a name, you’ll see it in the interaction prompt even after you quit and load your save.
 
 **There’s no playable public build yet.** You can follow development here and find future downloads under [Releases](https://github.com/Okerlund/UnwrittenPath-Public/releases). The game’s source code is kept private.
