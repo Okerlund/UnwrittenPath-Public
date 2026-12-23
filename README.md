@@ -21,6 +21,12 @@ The prototype checks for changes every minute. Press **F5** to quicksave, or pre
 
 **Save & Exit** closes the game as soon as saving succeeds. If saving fails, the menu stays open so you can retry. Closing the window or pressing **Alt+F4** exits without another save. Any progress since the last save will be lost.
 
+## In design — Quests and the Journal
+
+I’m designing quests that remember what you’ve already found. If you stumble across a clue before anyone asks for help, you may be able to tell them what you saw on your first visit.
+
+The plan is to keep your observations and hints together under **Leads**. As you learn more, the Journal will mark finished objectives and reveal new ones. Your choices can change how a quest ends and what people say when you return.
+
 ## Development and releases
 
 **There’s no playable public build yet.** You can follow development here and find future downloads under [Releases](https://github.com/Okerlund/UnwrittenPath-Public/releases). The game’s source code is kept private.
